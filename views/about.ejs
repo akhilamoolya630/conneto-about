@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<%- include('partials/head') %>
+<title>About — Conneto</title>
+</head>
+<body>
+
+<%- include('partials/navbar', { page: 'about' }) %>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg-img"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-grad-anim"></div>
+  <div class="hero-glow-pulse"></div>
+  <canvas id="heroCanvas"></canvas>
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge"><div class="badge-pulse"></div>About Conneto</div>
+      <h1 class="hero-h1">
+        <span class="hero-line1">Where Talent</span>
+        <span class="grad-text">Meets Opportunity</span>
+      </h1>
+      <p class="hero-p">Conneto is a smart internship portal built to bridge the gap between ambitious students and forward-thinking companies — making the path from campus to career faster, smarter, and transparent.</p>
+      <div class="hero-btns">
+        <a href="#" class="btn-hp">Explore Internships</a>
+        <a href="/contact" class="btn-hs">Contact Us</a>
+      </div>
+    </div>
+    <div class="hero-card-wrap">
+      <div class="hero-card">
+        <div class="hc-head">Platform Overview</div>
+        <div class="hc-metrics">
+          <div class="hc-row">
+            <div class="hc-icon" style="background:rgba(124,58,237,.28)">
+              <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div class="hc-val" data-target="11988" data-suffix="+">0</div>
+            <div class="hc-lbl">Students Registered</div>
+          </div>
+          <div class="hc-row">
+            <div class="hc-icon" style="background:rgba(192,38,211,.28)">
+              <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            </div>
+            <div class="hc-val" data-target="400" data-suffix="+">0</div>
+            <div class="hc-lbl">Verified Companies</div>
+          </div>
+          <div class="hc-row" style="grid-column:1/-1;aspect-ratio:auto;flex-direction:row;justify-content:flex-start;gap:1rem;padding:1.1rem 1.2rem">
+            <div class="hc-icon" style="background:rgba(168,85,247,.28);flex-shrink:0">
+              <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+            </div>
+            <div style="text-align:left">
+              <div class="hc-val" data-target="1798" data-suffix="+">0</div>
+              <div class="hc-lbl">Internships Posted</div>
+            </div>
+          </div>
+        </div>
+        <div class="hc-live"><div class="live-dot"></div>Platform is live &amp; growing</div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar" id="statsBar">
+  <canvas id="statsCanvas"></canvas>
+  <div class="stats-live-badge">
+    <div class="stats-live-inner"><div class="stats-live-dot"></div>Platform is live &amp; growing</div>
+  </div>
+  <div class="stats-inner reveal rv-up" id="statsGrid">
+    <div class="stat-box" data-delay="0">
+      <div class="stat-shine"></div>
+      <div class="stat-icon si-v"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+      <div class="stat-v-wrap"><div class="stat-v"><span data-target="11988" data-suffix="+">0</span></div></div>
+      <div class="stat-l">Students Registered</div>
+    </div>
+    <div class="stat-box d1" data-delay="100">
+      <div class="stat-shine" style="animation-delay:.8s"></div>
+      <div class="stat-icon si-p"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
+      <div class="stat-v-wrap"><div class="stat-v"><span data-target="400" data-suffix="+">0</span></div></div>
+      <div class="stat-l">Verified Companies</div>
+    </div>
+    <div class="stat-box d2" data-delay="200">
+      <div class="stat-shine" style="animation-delay:1.6s"></div>
+      <div class="stat-icon si-b"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg></div>
+      <div class="stat-v-wrap"><div class="stat-v"><span data-target="1798" data-suffix="+">0</span></div></div>
+      <div class="stat-l">Internships Posted</div>
+    </div>
+    <div class="stat-box d3" data-delay="300">
+      <div class="stat-shine" style="animation-delay:2.4s"></div>
+      <div class="stat-icon si-g"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+      <div class="stat-v-wrap"><div class="stat-v"><span data-target="94" data-suffix="%">0</span></div></div>
+      <div class="stat-l">Student Satisfaction</div>
+    </div>
+  </div>
+</div>
+
+<!-- STORY -->
+<section class="section story-bg">
+  <div class="si">
+    <div class="story-grid">
+      <div class="story-vis reveal rv-left">
+        <div class="story-img-box">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=900&q=80" alt="Team at work">
+        </div>
+        <div class="badge-a"><div class="badge-a-val">2021</div><div class="badge-a-lbl">Year Founded</div></div>
+        <div class="badge-b"><div class="badge-b-val">98%</div><div class="badge-b-lbl">Placement Rate</div></div>
+      </div>
+      <div class="story-text reveal rv-right">
+        <div class="sec-pill">
+          <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          Our Story
+        </div>
+        <h2 class="sec-h2">We Exist to Close the Opportunity Gap</h2>
+        <p>Founded in Udupi, Karnataka, Conneto was born from a real frustration — talented students struggling to find the right internships, and companies spending weeks on irrelevant applications.</p>
+        <p>We built a platform that connects the right people with the right opportunities, with tools that make the process transparent, trackable, and genuinely useful for both sides.</p>
+        <div class="chips">
+          <div class="chip chip-b"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Free for Students</div>
+          <div class="chip chip-g"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Verified Listings</div>
+          <div class="chip chip-a"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Real-time Updates</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MISSION & VISION -->
+<section class="mv-section">
+  <div class="si" style="position:relative;z-index:1">
+    <div class="center reveal rv-up">
+      <div class="mv-dark-pill">Our Purpose</div>
+      <h2 class="mv-dark-h2">Mission &amp; Vision</h2>
+      <p class="mv-dark-sub">The beliefs and goals that drive every decision we make at Conneto.</p>
+    </div>
+    <div class="mv-cards-row">
+      <!-- MISSION -->
+      <div class="mv-card mv-card-m">
+        <div class="mv-card-inner">
+          <div class="mv-card-icon mvi-m">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+          </div>
+          <div class="mv-card-tag">Our Mission</div>
+          <div class="mv-card-title">Simplify. Connect. Launch.</div>
+          <div class="mv-card-desc">To simplify the internship hiring process by creating a transparent, efficient, and accessible platform for students and recruiters — removing every layer of friction and creating genuine connections that matter.</div>
+          <div class="mv-divider"></div>
+          <div class="mv-pillars">
+            <div class="mv-pillar mv-pillar-m"><div class="mp-dot-m"></div><div class="mp-txt">Transparency at every application stage</div></div>
+            <div class="mv-pillar mv-pillar-m"><div class="mp-dot-m"></div><div class="mp-txt">Accessibility for students across all backgrounds</div></div>
+            <div class="mv-pillar mv-pillar-m"><div class="mp-dot-m"></div><div class="mp-txt">Efficiency for recruiters and hiring teams</div></div>
+          </div>
+        </div>
+      </div>
+      <!-- VISION -->
+      <div class="mv-card mv-card-v">
+        <div class="mv-card-inner">
+          <div class="mv-card-icon mvi-v">
+            <svg viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <div class="mv-card-tag">Our Vision</div>
+          <div class="mv-card-title">India's Most Trusted Internship Platform</div>
+          <div class="mv-card-desc">To become the most trusted internship ecosystem in India — a platform where every student finds a launchpad that fits their potential, and every company discovers talent that powers their next chapter.</div>
+          <div class="mv-divider"></div>
+          <div class="mv-pillars">
+            <div class="mv-pillar mv-pillar-v"><div class="mp-dot-v"></div><div class="mp-txt">10 lakh students placed by 2027</div></div>
+            <div class="mv-pillar mv-pillar-v"><div class="mp-dot-v"></div><div class="mp-txt">Partnerships with 500+ universities</div></div>
+            <div class="mv-pillar mv-pillar-v"><div class="mp-dot-v"></div><div class="mp-txt">Expand to Southeast Asia by 2026</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section hiw-bg">
+  <div class="hiw-bg-img"></div>
+  <div class="hiw-bg-overlay"></div>
+  <div class="hiw-bg-glow"></div>
+  <div class="si">
+    <div class="center reveal rv-up">
+      <div class="sec-pill"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>The Process</div>
+      <h2 class="sec-h2">How Conneto Works</h2>
+      <p class="sec-sub">Two clear journeys, one powerful platform. Built for both students and companies.</p>
+    </div>
+    <div class="hiw-tabs-wrap reveal rv-up d1">
+      <div class="hiw-tabs">
+        <div class="hiw-tab active" onclick="switchTab('stu',this)">For Students</div>
+        <div class="hiw-tab" onclick="switchTab('com',this)">For Companies</div>
+      </div>
+    </div>
+
+    <!-- Students Tab -->
+    <div class="hiw-panel active" id="tab-stu">
+      <div class="flow-grid reveal rv-up d2">
+        <div class="flow-card">
+          <div class="fc-img"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&q=80" alt="Create Profile" loading="lazy"></div>
+          <div class="fc-num">01</div>
+          <div class="fc-icon-wrap"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+          <div class="fc-title">Create Your Profile</div>
+          <div class="fc-desc">Build a standout profile highlighting your skills, education, and projects that gets you noticed by top companies.</div>
+          <div class="fc-arrow"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+        </div>
+        <div class="flow-card d1">
+          <div class="fc-img"><img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=600&q=80" alt="Upload Resume" loading="lazy"></div>
+          <div class="fc-num">02</div>
+          <div class="fc-icon-wrap"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div>
+          <div class="fc-title">Upload Your Resume</div>
+          <div class="fc-desc">Add your latest resume so companies can evaluate your background even before you apply to a role.</div>
+          <div class="fc-arrow"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+        </div>
+        <div class="flow-card d2">
+          <div class="fc-img"><img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=600&q=80" alt="Browse and Apply" loading="lazy"></div>
+          <div class="fc-num">03</div>
+          <div class="fc-icon-wrap"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+          <div class="fc-title">Browse &amp; Apply</div>
+          <div class="fc-desc">Explore curated internship listings tailored to your skills and interests. Apply to any role with one click.</div>
+          <div class="fc-arrow"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+        </div>
+      </div>
+      <div class="flow-grid-bot reveal rv-up d3">
+        <div class="flow-card">
+          <div class="fc-img"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80" alt="Track Status" loading="lazy"></div>
+          <div class="fc-num">04</div>
+          <div class="fc-icon-wrap"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+          <div class="fc-title">Track Application Status</div>
+          <div class="fc-desc">Real-time updates at every stage. Know exactly where you stand — always.</div>
+          <div class="fc-arrow"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+        </div>
+        <div class="flow-card d1">
+          <div class="fc-img"><img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=600&q=80" alt="Interview" loading="lazy"></div>
+          <div class="fc-num">05</div>
+          <div class="fc-icon-wrap"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 14a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.06 3h3a2 2 0 0 1 2 1.72c.127.96.361 1.9.7 2.81a2 2 0 0 1-.45 2.11L7.09 10.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.34 1.85.574 2.81.7A2 2 0 0 1 22 18z"/></svg></div>
+          <div class="fc-title">Get Shortlisted &amp; Interview</div>
+          <div class="fc-desc">Receive interview calls and schedule directly through the platform. Land your first internship.</div>
+          <div class="fc-arrow"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Companies Tab -->
+    <div class="hiw-panel" id="tab-com">
+      <div class="flow-grid reveal rv-up d2">
+        <div class="flow-card">
+          <div class="fc-img"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=80" alt="Register Company" loading="lazy"></div>
+          <div class="fc-num">01</div>
+          <div class="fc-icon-wrap fc-icon-dk"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
+          <div class="fc-title">Register Company</div>
+          <div class="fc-desc">Set up a verified company profile that builds trust and makes your brand visible to thousands of talented students.</div>
+          <div class="fc-arrow"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+        </div>
+        <div class="flow-card d1">
+          <div class="fc-img"><img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&q=80" alt="Post Opportunities" loading="lazy"></div>
+          <div class="fc-num">02</div>
+          <div class="fc-icon-wrap fc-icon-dk"><svg viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></div>
+          <div class="fc-title">Post Opportunities</div>
+          <div class="fc-desc">Create detailed internship listings in under 5 minutes — specify role, stipend, duration, and required skills.</div>
+          <div class="fc-arrow"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+        </div>
+        <div class="flow-card d2">
+          <div class="fc-img"><img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=600&q=80" alt="Browse Profiles" loading="lazy"></div>
+          <div class="fc-num">03</div>
+          <div class="fc-icon-wrap fc-icon-dk"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg></div>
+          <div class="fc-title">Browse Profiles</div>
+          <div class="fc-desc">Access a rich pool of applicants. Browse student profiles, resumes, portfolios, and skill endorsements.</div>
+          <div class="fc-arrow"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+        </div>
+      </div>
+      <div class="flow-grid-bot reveal rv-up d3">
+        <div class="flow-card">
+          <div class="fc-img"><img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?w=600&q=80" alt="Shortlist Candidates" loading="lazy"></div>
+          <div class="fc-num">04</div>
+          <div class="fc-icon-wrap fc-icon-dk"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+          <div class="fc-title">Shortlist Candidates</div>
+          <div class="fc-desc">Use smart filters to sort by skills, GPA, and experience. Find the best candidates in minutes, not days.</div>
+          <div class="fc-arrow"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+        </div>
+        <div class="flow-card d1">
+          <div class="fc-img"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&q=80" alt="Schedule Interviews" loading="lazy"></div>
+          <div class="fc-num">05</div>
+          <div class="fc-icon-wrap fc-icon-dk"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+          <div class="fc-title">Schedule Interviews</div>
+          <div class="fc-desc">Reach out and book interviews directly through the platform. Coordinate, confirm, and hire all in one place.</div>
+          <div class="fc-arrow"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE -->
+<section class="why-bg">
+  <div class="why-bg-img"></div>
+  <div class="why-bg-overlay"></div>
+  <div class="why-bg-glow"></div>
+  <div class="si">
+    <div class="center reveal rv-up">
+      <div class="mv-dark-pill" style="color:#e879f9;background:rgba(192,38,211,.18);border-color:rgba(217,70,239,.35)">Why Conneto</div>
+      <h2 class="mv-dark-h2" style="color:#fff">Five Reasons to Choose Us</h2>
+      <p class="mv-dark-sub" style="margin:0 auto;color:rgba(255,255,255,.78)">Every feature is purpose-built for India's internship market — designed for both students and companies.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal rv-sc">
+        <div class="w-num">01</div>
+        <div class="w-icon wi-bl"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+        <div class="w-h">Easy Application</div>
+        <p class="w-p">Apply to any internship in minutes. No complicated forms — just a clean, fast experience built for speed.</p>
+      </div>
+      <div class="why-card reveal rv-sc d1">
+        <div class="w-num">02</div>
+        <div class="w-icon wi-gr"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+        <div class="w-h">Verified Companies</div>
+        <p class="w-p">Every company is vetted before listing. No scams, no fake opportunities — only real career growth awaits.</p>
+      </div>
+      <div class="why-card reveal rv-sc d2">
+        <div class="w-num">03</div>
+        <div class="w-icon wi-am"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg></div>
+        <div class="w-h">Smart Shortlisting</div>
+        <p class="w-p">AI-assisted filters help companies find the perfect match in seconds — not weeks of manual screening.</p>
+      </div>
+      <div class="why-card reveal rv-sc d3">
+        <div class="w-num">04</div>
+        <div class="w-icon wi-vi"><svg viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>
+        <div class="w-h">Real-time Tracking</div>
+        <p class="w-p">Students always know exactly where their application stands — full visibility at every single stage.</p>
+      </div>
+      <div class="why-card reveal rv-sc d4">
+        <div class="w-num">05</div>
+        <div class="w-icon wi-re"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+        <div class="w-h">Secure by Design</div>
+        <p class="w-p">Enterprise-grade security with full data control. Your information is yours — always safe and protected.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="section team-bg">
+  <div class="si">
+    <div class="team-grid">
+      <div class="team-text reveal rv-left">
+        <div class="sec-pill">
+          <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          Our Team
+        </div>
+        <h2 class="sec-h2">A Team That Cares About Your Career</h2>
+        <p style="font-size:1rem;color:var(--muted);margin-bottom:.9rem">We are a passionate team of educators, engineers, and recruiters who experienced the frustration of a broken internship system. So we built something better.</p>
+        <p style="font-size:1rem;color:var(--muted);font-weight:500;line-height:1.82">Based in Udupi, Karnataka, we work closely with universities and top companies across India to create meaningful connections that last beyond the internship.</p>
+        <div class="chips">
+          <div class="chip chip-b"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Udupi, Karnataka</div>
+          <div class="chip chip-g"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Pan-India Coverage</div>
+        </div>
+      </div>
+      <div class="img-mosaic reveal rv-right">
+        <div class="im-item im-tall">
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=700&q=80" alt="Team">
+          <div class="im-overlay"><span class="im-lbl">Our Udupi HQ</span></div>
+        </div>
+        <div class="im-item">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?w=700&q=80" alt="Product">
+          <div class="im-overlay"><span class="im-lbl">Product Team</span></div>
+        </div>
+        <div class="im-item">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=700&q=80" alt="Strategy">
+          <div class="im-overlay"><span class="im-lbl">Strategy Sessions</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <canvas id="ctaCanvas"></canvas>
+  <div class="cta-inner reveal rv-up">
+    <h2>Ready to Find Your Next Opportunity?</h2>
+    <p>Join thousands of students and hundreds of companies already building careers on Conneto — India's fastest growing internship platform.</p>
+    <div class="cta-btns">
+      <a href="#" class="btn-cp">Join as Student</a>
+      <a href="/contact" class="btn-cs">Contact Our Team</a>
+    </div>
+  </div>
+</section>
+
+<%- include('partials/footer') %>
+
+<script src="/js/main.js"></script>
+</body>
+</html>

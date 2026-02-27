@@ -1,0 +1,27 @@
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <a href="/" class="logo">CONNETO</a>
+  <ul class="nvl">
+    <li><a href="/" class="<%= page === 'home' ? 'active' : '' %>">Home</a></li>
+    <li><a href="/about" class="<%= page === 'about' ? 'active' : '' %>">About</a></li>
+    <li><a href="/contact" class="<%= page === 'contact' ? 'active' : '' %>">Contact</a></li>
+  </ul>
+  <div class="nvr">
+    <a href="#" class="btn btn-outline">Sign In</a>
+    <a href="#" class="btn btn-primary">Get Started</a>
+  </div>
+  <button class="ham" id="hamBtn" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU OVERLAY -->
+<div class="mob-menu" id="mobMenu">
+  <a href="/" class="<%= page === 'home' ? 'active' : '' %>">Home</a>
+  <a href="/about" class="<%= page === 'about' ? 'active' : '' %>">About</a>
+  <a href="/contact" class="<%= page === 'contact' ? 'active' : '' %>">Contact</a>
+  <div class="mob-menu-btns">
+    <a href="#" class="btn btn-outline">Sign In</a>
+    <a href="#" class="btn btn-primary">Get Started</a>
+  </div>
+</div>

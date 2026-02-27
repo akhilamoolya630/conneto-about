@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<%- include('partials/head') %>
+<title>Home — Conneto</title>
+</head>
+<body>
+<%- include('partials/navbar', { page: 'home' }) %>
+<section style="min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:2rem">
+  <div>
+    <h1 style="font-family:'Outfit',sans-serif;font-size:3rem;font-weight:900;color:#fff;margin-bottom:1rem">Welcome to <span style="background:linear-gradient(135deg,#5b21b6,#9333ea,#c026d3);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">CONNETO</span></h1>
+    <p style="color:#cbd5e1;font-size:1.1rem;margin-bottom:2rem">India's smartest internship platform.</p>
+    <a href="/about" style="padding:.9rem 2rem;border-radius:12px;background:linear-gradient(135deg,#5b21b6,#9333ea,#c026d3);color:#fff;font-family:'Outfit',sans-serif;font-size:.95rem;font-weight:800;text-decoration:none">Learn About Us</a>
+  </div>
+</section>
+<%- include('partials/footer') %>
+<script src="/js/main.js"></script>
+</body>
+</html>

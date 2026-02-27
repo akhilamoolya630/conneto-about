@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<%- include('partials/head') %>
+<title>404 — Conneto</title>
+</head>
+<body>
+<%- include('partials/navbar', { page: '' }) %>
+<section style="min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:2rem">
+  <div>
+    <h1 style="font-family:'Outfit',sans-serif;font-size:6rem;font-weight:900;background:linear-gradient(135deg,#5b21b6,#9333ea,#c026d3);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:.5rem">404</h1>
+    <p style="color:#cbd5e1;font-size:1.2rem;margin-bottom:2rem">Page not found.</p>
+    <a href="/" style="padding:.9rem 2rem;border-radius:12px;background:linear-gradient(135deg,#5b21b6,#9333ea,#c026d3);color:#fff;font-family:'Outfit',sans-serif;font-size:.95rem;font-weight:800;text-decoration:none">Back to Home</a>
+  </div>
+</section>
+<%- include('partials/footer') %>
+<script src="/js/main.js"></script>
+</body>
+</html>
